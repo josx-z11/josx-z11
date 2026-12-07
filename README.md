@@ -13,6 +13,6 @@ Me gusta hacer las cosas bien, aprender a fondo cómo funciona cada herramienta 
 
 ---
 
-#### 📫 Contacto:
+####  Contacto:
 - **Correo** [josx.z11@gmail.com]
-- **Ubicación:** Bolivar-Cauca, Colombia
+- **Ubicación:** Popyan-Cauca, Colombia
