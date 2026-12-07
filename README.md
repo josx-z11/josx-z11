@@ -22,4 +22,5 @@ Me enfoco en construir aplicaciones web escalables, limpias y funcionales, cuida
 
 ####  Contacto
 * **Correo:** josx.z11@gmail.com
-* **Ubicación:**       Popayán, Cauca, Colombia 
+* **Ubicación:** 
+Popayán, Cauca, Colombia 
