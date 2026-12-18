@@ -51,6 +51,6 @@ Me caracterizo por la disciplina, la capacidad de aprendizaje y el compromiso co
 
 ## Contacto
 
-- **Correo:** [josx.z11@gmail.com](mailto:josx.z11@gmail.com)
+- **Correo:** [josx.z11@gmail.com](mailto:josx.z11@icloud.com)
 - **Ubicación:** Popayán, Cauca, Colombia
 
